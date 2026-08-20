@@ -1,0 +1,7 @@
+# Core & Optional Dependencies for AI Companion Chatbot (Sravani 🌸 & Tony 💙)
+
+# High-Quality Image Rendering & Multimodal Vision Support
+Pillow>=10.0.0
+
+# Natural Text-to-Speech (TTS) Voice Engine
+pyttsx3>=2.90
